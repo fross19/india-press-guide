@@ -1,1 +1,1 @@
-- Static prerender: every public URL is listed in `pages` in vite.config.ts (mirror public/sitemap.xml); router uses `trailingSlash: "preserve"` because the prerender crawler loops on the trailing-slash redirect otherwise.
+- Prerender is disabled (`prerender.enabled: false`) because Netlify builds use the Nitro preset with SSR; `pages` list kept mirroring public/sitemap.xml. Router keeps `trailingSlash: "preserve"`.

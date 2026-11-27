@@ -37,6 +37,6 @@ export default defineConfig({
       { path: "/category/magazines-lifestyle" },
       { path: "/hi/category/magazines-lifestyle" },
     ],
-    prerender: { enabled: true, autoStaticPathsDiscovery: false },
+    prerender: { enabled: false },
   },
 });
