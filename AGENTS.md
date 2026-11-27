@@ -1,0 +1,1 @@
+- Static prerender: every public URL is listed in `pages` in vite.config.ts (mirror public/sitemap.xml); router uses `trailingSlash: "preserve"` because the prerender crawler loops on the trailing-slash redirect otherwise.
